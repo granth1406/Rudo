@@ -60,7 +60,7 @@ Rudo
     ├── Notices
     ├── Admissions
     └── Results
-```
+
 
 ## 🕷️ Crawling & Website Discovery
 
