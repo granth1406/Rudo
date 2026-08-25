@@ -6,11 +6,11 @@
 
 A powerful web monitoring platform that tracks websites, webpages, content, elements, and links, detects meaningful changes, and keeps users informed.
 
-[![Status](https://img.shields.io/badge/Status-In%20Development-orange)]()
-[![Frontend](https://img.shields.io/badge/Frontend-React-blue)]()
-[![Backend](https://img.shields.io/badge/Backend-Node.js-green)]()
-[![Database](https://img.shields.io/badge/Database-MongoDB-success)]()
-[![License](https://img.shields.io/badge/License-MIT-yellow)]()
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Frontend](https://img.shields.io/badge/Frontend-React-blue)
+![Backend](https://img.shields.io/badge/Backend-Node.js-green)
+![Database](https://img.shields.io/badge/Database-MongoDB-success)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
 </div>
 
@@ -22,7 +22,7 @@ A powerful web monitoring platform that tracks websites, webpages, content, elem
 
 Instead of manually checking websites again and again, Rudo monitors them automatically.
 
-Track:
+### Track:
 
 - 🌐 **Entire Websites**
 - 📄 **Specific Webpages**
@@ -60,11 +60,10 @@ Rudo
     ├── Notices
     ├── Admissions
     └── Results
+```
 
+---
 
-## 🕷️ Crawling & Website Discovery
-
-```md
 ## 🕷️ Crawling & Website Discovery
 
 Rudo can crawl websites and discover new pages automatically.
@@ -110,12 +109,11 @@ Previous Snapshot
 Current Snapshot
         │
         ▼
- Change Detection
+Change Detection
+```
 
+---
 
-## 🧹 Meaningful Change Filtering
-
-```md
 ## 🧹 Meaningful Change Filtering
 
 Not every change deserves a notification.
@@ -129,7 +127,7 @@ Rudo filters unnecessary differences such as:
 - Dynamic content
 - User-configured ignored sections
 
-Example:
+### Example
 
 ```text
 "Price: ₹69,999"
@@ -137,13 +135,16 @@ Example:
         ≠
 
 "Price:      ₹69,999"
+```
 
+After normalization:
+
+```text
 No meaningful change detected
+```
 
+---
 
-## 📸 Snapshots & Version History
-
-```md
 ## 📸 Snapshots & Version History
 
 Every monitored resource can maintain historical versions.
@@ -163,12 +164,10 @@ Monitor
 ├── Snapshot #2
 ├── Snapshot #3 ⭐ Important
 └── Snapshot #4
+```
 
+---
 
-
-## 🔔 Smart Notifications
-
-```md
 ## 🔔 Smart Notifications
 
 Create custom notification rules.
@@ -193,7 +192,6 @@ Examples:
 
 ---
 
-
 ## ⚙️ Automated Monitoring
 
 Rudo can automatically monitor websites on custom schedules.
@@ -209,3 +207,388 @@ Rudo can automatically monitor websites on custom schedules.
 Monitor A → Every 15 minutes
 Monitor B → Every 1 hour
 Monitor C → Every day
+```
+
+---
+
+## 📊 Dashboard & Analytics
+
+A central dashboard for monitoring everything.
+
+- Monitor overview
+- Active monitors
+- Paused monitors
+- Failed monitors
+- Recent changes
+- Recent activity
+- Failed crawls
+- Last checked
+- Last changed
+- Search
+- Filtering
+- Sorting
+- User-friendly analytics
+
+> Advanced analytics are planned for future versions.
+
+---
+
+## ❤️ Website Health Monitoring
+
+Rudo monitors more than just content.
+
+Track:
+
+- 🟢 Online / 🔴 Offline status
+- HTTP status codes
+- Response time
+- SSL certificate information
+- Timeouts
+- Failure history
+
+---
+
+## 👤 Authentication & Users
+
+- User registration
+- Login and logout
+- Secure authentication
+- Protected routes
+- User-owned monitors
+- User-owned data
+- Notification preferences
+- Default monitoring settings
+- Theme preferences
+- Timezone settings
+
+---
+
+## 📋 Monitor Templates
+
+Quickly create monitors using predefined configurations.
+
+- 💰 Price Tracker
+- 💼 Job Tracker
+- 📰 News Tracker
+- 🛡️ Security Advisory Tracker
+- 📈 Competitor Monitor
+- ⚙️ Custom Monitor
+
+---
+
+## 📜 Activity Logs
+
+Track important events across the platform.
+
+- Monitor created
+- Monitor updated
+- Monitor paused or resumed
+- Crawl started
+- Crawl completed
+- Crawl failed
+- Change detected
+- Notification delivered
+- Important snapshot flagged
+- Settings updated
+
+---
+
+# 🏗️ System Architecture
+
+```text
+┌──────────────────────────────┐
+│                              │
+│          RUDO PWA            │
+│       React + Vite           │
+│                              │
+└──────────────┬───────────────┘
+               │
+            REST API
+               │
+               ▼
+┌──────────────────────────────┐
+│                              │
+│       Node.js + Express      │
+│                              │
+└──────────────┬───────────────┘
+               │
+      ┌────────┼────────┐
+      │        │        │
+      ▼        ▼        ▼
+ Scheduler    Queue    Auth
+      │        │
+      └────────▼────────┘
+               │
+               ▼
+         Crawl Workers
+               │
+               ▼
+            Crawler
+               │
+               ▼
+            Scraper
+               │
+               ▼
+           Normalizer
+               │
+               ▼
+           Snapshots
+               │
+               ▼
+       Comparison Engine
+               │
+               ▼
+       Change Detection
+               │
+               ▼
+      Filter & Priority
+               │
+               ▼
+        Notifications
+               │
+               ▼
+            MongoDB
+```
+
+---
+
+# 🔄 Monitoring Pipeline
+
+```text
+Create Monitor
+      │
+      ▼
+Scheduled Check / Manual Check
+      │
+      ▼
+Job Queue
+      │
+      ▼
+Controlled Concurrent Processing
+      │
+      ▼
+Crawl
+      │
+      ▼
+Scrape
+      │
+      ▼
+Normalize
+      │
+      ▼
+Store Snapshot
+      │
+      ▼
+Compare Previous Snapshot
+      │
+      ▼
+Detect Changes
+      │
+      ▼
+Filter Insignificant Changes
+      │
+      ▼
+Assign Priority
+      │
+      ▼
+Apply Notification Rules
+      │
+      ▼
+Notify User
+```
+
+---
+
+# 🗂️ Database Architecture
+
+## Core Collections
+
+```text
+users
+monitors
+snapshots
+changes
+notifications
+crawlLogs
+healthRecords
+activityLogs
+monitorTemplates
+```
+
+## Monitor Hierarchy
+
+Rudo uses a single `monitors` collection with self-referencing relationships.
+
+```text
+User
+│
+├── Monitor
+│   │
+│   ├── Sub-Monitor
+│   ├── Sub-Monitor
+│   └── Sub-Monitor
+│
+└── Monitor
+    │
+    ├── Sub-Monitor
+    └── Sub-Monitor
+```
+
+### Parent Monitor
+
+```js
+parentId: null
+```
+
+### Sub-Monitor
+
+```js
+parentId: "parent-monitor-id"
+```
+
+---
+
+# 🛠️ Tech Stack
+
+| Layer | Technology |
+|---|---|
+| 🎨 Frontend | React + Vite |
+| 💅 Styling | Tailwind CSS |
+| ⚙️ Backend | Node.js + Express.js |
+| 🗄️ Database | MongoDB + Mongoose |
+| 🕷️ Static Scraping | Cheerio |
+| 🌐 Dynamic Scraping | Puppeteer |
+| 🔐 Authentication | JWT + Refresh Tokens |
+| 📱 Platform | Progressive Web App |
+
+---
+
+# 📁 Backend Structure
+
+```text
+server/
+│
+├── config/
+│
+├── controllers/
+│   ├── auth.controller.js
+│   ├── user.controller.js
+│   ├── monitor.controller.js
+│   ├── snapshot.controller.js
+│   ├── change.controller.js
+│   ├── notification.controller.js
+│   ├── health.controller.js
+│   ├── analytics.controller.js
+│   └── template.controller.js
+│
+├── models/
+│   ├── User.js
+│   ├── Monitor.js
+│   ├── Snapshot.js
+│   ├── Change.js
+│   ├── Notification.js
+│   ├── CrawlLog.js
+│   ├── HealthRecord.js
+│   ├── ActivityLog.js
+│   └── MonitorTemplate.js
+│
+├── routes/
+├── services/
+├── jobs/
+├── queues/
+├── middleware/
+├── utils/
+│
+├── app.js
+└── server.js
+```
+
+### Application Flow
+
+```text
+Routes
+   │
+   ▼
+Controllers
+   │
+   ▼
+Services
+   │
+   ▼
+Models
+   │
+   ▼
+MongoDB
+```
+
+---
+
+# 🧠 Design Philosophy
+
+Rudo is primarily a **software engineering project**.
+
+The system is built around:
+
+- Web crawling
+- Web scraping
+- Data normalization
+- Snapshot storage
+- Content hashing
+- Version comparison
+- Rule-based change detection
+- Meaningful change filtering
+- Priority scoring
+- Queues
+- Controlled concurrency
+- Scheduling
+- Notification systems
+
+> **No AI is currently used in Rudo.**
+
+The core platform works entirely through traditional software engineering.
+
+---
+
+# 📱 Platform Support
+
+Rudo is designed as a responsive Progressive Web App.
+
+```text
+              RUDO PWA
+                 │
+        ┌────────┼────────┐
+        │        │        │
+        ▼        ▼        ▼
+     Desktop   Android    iOS
+     Browser   Browser   Browser
+```
+
+---
+
+# 🚧 Future Scope
+
+Planned for future versions:
+
+- Advanced analytics
+- Import and export monitor configurations
+- Additional monitoring templates
+- More notification integrations
+- Optional AI-powered change summaries, if genuinely useful
+
+---
+
+<div align="center">
+
+## 📌 Project Status
+
+### 🚧 Currently In Development
+
+The feature set and system architecture have been defined.
+
+**Next step: Building Rudo from scratch.**
+
+---
+
+Built with ☕, debugging, and a refusal to manually refresh websites forever.
+
+</div>
